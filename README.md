@@ -43,4 +43,4 @@ get your hands dirty if you're planning to use it.
 
 ## AI usage disclosure
 
-[I use LLMs when working on my projects.](https://dpc.pw/posts/personal-ai-usage-disclosure/)
+[I use LLMs when working on my projects.](https://dpc.pw/posts/he-went-to-the-slop-side/)
